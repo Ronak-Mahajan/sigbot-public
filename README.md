@@ -179,3 +179,8 @@ That system was far larger, used live market data over WebSockets with REST fall
 standby.
 
 [docs/DESIGN.md](docs/DESIGN.md) is the plan the code was written from.
+
+## Copyright
+
+Copyright (c) 2026 Ronak Mahajan. All rights reserved. You may read this code and run it to evaluate my work. Any other
+use, including copying it into other projects, modifying it or redistributing it, needs my written permission.
